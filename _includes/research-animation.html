@@ -1,0 +1,54 @@
+<link rel="stylesheet" href="assets/research-motion/scenes.css?v=17.8">
+<div id="known-to-unknown" role="group" aria-labelledby="research-focus-title" inert>
+  <div class="gallery">
+    <figure class="scene">
+      <button type="button" class="art" aria-haspopup="dialog" aria-label="Explore amodal perception" tabindex="-1"><img class="poster" src="assets/research-motion/preview-1.webp" alt="" width="630" height="495"><canvas aria-hidden="true"></canvas></button>
+      <figcaption><h3><button type="button" class="open" aria-haspopup="dialog">Amodal Perception<i></i></button></h3>
+      <div class="axis"><span>Visible parts</span><i><b></b></i><span>Full shape</span></div></figcaption>
+    </figure>
+    <figure class="scene">
+      <button type="button" class="art" aria-haspopup="dialog" aria-label="Explore cloud imputation" tabindex="-1"><img class="poster" src="assets/research-motion/preview-2.webp" alt="" width="630" height="495"><canvas aria-hidden="true"></canvas></button>
+      <figcaption><h3><button type="button" class="open" aria-haspopup="dialog">Cloud Imputation<i></i></button></h3>
+      <div class="axis"><span>Cloud cover</span><i><b></b></i><span>Restored field</span></div></figcaption>
+    </figure>
+    <figure class="scene">
+      <button type="button" class="art" aria-haspopup="dialog" aria-label="Explore climate forecasting" tabindex="-1"><img class="poster" src="assets/research-motion/preview-3.webp" alt="" width="630" height="495"><canvas aria-hidden="true"></canvas></button>
+      <figcaption><h3><button type="button" class="open" aria-haspopup="dialog">Climate Forecasting<i></i></button></h3>
+      <div class="axis"><span>History</span><i><b></b></i><span>Future</span></div></figcaption>
+    </figure>
+  </div>
+  <div id="dock"><button class="recenter" type="button" hidden aria-label="Center both globes on Beijing" title="Center both globes on Beijing"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 5v6h6M4 11a8.2 8.2 0 1 1 2.2 7"/></svg></button>
+    <div class="controls" role="group" aria-label="Animation controls">
+      <button class="play" type="button" aria-label="Pause animation" title="Pause (Space)">
+        <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.6"/><rect x="14" y="4" width="5" height="16" rx="1.6"/></svg>
+        <svg class="resume" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.6c0-1.27 1.4-2.04 2.47-1.36l12 7.42a1.58 1.58 0 0 1 0 2.68l-12 7.42C7.4 21.44 6 20.67 6 19.4z"/></svg>
+      </button>
+      <button class="end" type="button" aria-label="Show the known inputs">Known</button>
+      <div class="slider">
+        <div class="track" aria-hidden="true"><div class="handle"></div></div>
+        <input type="range" min="0" max="1000" value="0" aria-label="Reveal the unknown" aria-valuetext="Known inputs">
+      </div>
+      <button class="end" type="button" aria-label="Show the inferred results">Unknown</button>
+    </div>
+  </div>
+
+  <dialog aria-labelledby="detail-title" aria-describedby="explanation">
+  <div class="detail">
+    <button type="button" class="close" aria-label="Close" autofocus><svg viewBox="0 0 24 24"><path d="M6 6L18 18M6 18L18 6"/></svg></button>
+    <div class="focusrow">
+      <canvas id="large" aria-hidden="true"></canvas>
+      <div class="detailtext">
+        <h2 id="detail-title"></h2>
+        <p id="explanation"></p>
+        <div class="dnav">
+          <button type="button" class="step" aria-label="Previous research direction"><svg viewBox="0 0 24 24"><path d="M14 5L7 12L14 19"/></svg></button>
+          <button type="button" class="step" aria-label="Next research direction"><svg viewBox="0 0 24 24"><path d="M10 5L17 12L10 19"/></svg></button>
+          <button class="homeView" type="button" aria-label="Center both globes on Beijing">Reset view</button>
+        </div>
+      </div>
+    </div>
+    <div id="focusdock"></div>
+  </div>
+  </dialog>
+</div>
+<script type="module" src="assets/research-motion/scenes.js?v=17.8"></script>
